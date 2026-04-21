@@ -1,0 +1,7 @@
+/mnt/data/FENIX1UM/build/CMakeFiles/FENIX1UM.dir
+/mnt/data/FENIX1UM/build/CMakeFiles/edit_cache.dir
+/mnt/data/FENIX1UM/build/CMakeFiles/rebuild_cache.dir
+/mnt/data/FENIX1UM/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+/mnt/data/FENIX1UM/build/cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir
+/mnt/data/FENIX1UM/build/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+/mnt/data/FENIX1UM/build/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir
